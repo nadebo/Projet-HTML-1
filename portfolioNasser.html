@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Portfolio - ADEBO Nasser</title>
 </head>
 <body>
     <header>
@@ -11,8 +11,8 @@
             <ul type="none">
                 <li><a href="#home ">Accueil</a></li>
                 <li><a href="#about">À propos</a></li>
-                <li><a href="#works">Projets</a></li>
-                <li><a href="#resume">Curriculum Vitae</a></li>
+                <li><a href="#works">Expériences et Domaines</a></li>
+                <li><a href="#resume">Formation</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -22,12 +22,11 @@
             <h3>Docteur Vétérinaire</h3>
             <h1>ADEBO Nasser</h1>
             <h2>Santé animale | Productions animales | Innovation numérique.</h2>
-
             <p>Docteur vétérinaire diplômé de l'École Inter-États des Sciences et Médecine Vétérinaires (EISMV) de Dakar, je m'intéresse à l'amélioration de la santé animale, au développement des systèmes d'élevage et à la sécurité sanitaire des aliments. À travers mes expériences académiques et professionnelles, j'ai développé des compétences en médecine vétérinaire, production animale, suivi sanitaire, inspection des denrées alimentaires et recherche scientifique. Curieux et ouvert aux nouvelles technologies, je développe également mes compétences dans le numérique afin d'explorer les possibilités qu'offrent les outils digitaux pour améliorer les pratiques professionnelles et les systèmes de production.</p>
-            <img src="image/WAN02863.JPG" alt="Photo de Dr ADEBO Nasser" width="300">
+            <video src="image/1216.mp4" controls alt="Vidéo de présentation de Dr ADEBO Nasser" autoplay width="300" height="200"></video>
         </section>
         <section id="works">
-            <h1>expériences et domaines d'intervention</h1>
+            <h1>Expériences et Domaines d'intervention</h1>
             <ol>
                 <li>Médecine et santé animale</li>
                     <ul>
@@ -59,16 +58,47 @@
             </ol>
         </section>
         <section id="resume">
-            <h1>Curriculum Vitae</h1>
-            <p>Voici mon parcours professionnel.</p>
+            <h1>Formation</h1>
+            <table border="1">
+                <tr>
+                    <th>Formation académique</th>
+                    <th>Formations complémentaires</th>
+                </tr>
+                <tr>
+                    <td>Doctorat en médecine vétérinaire</td>
+                    <td>Rationnement et formulation des aliments</td>
+                </tr>
+                <tr>
+                    <td>Licence professionnelle en Production et Santé Animales</td>
+                    <td>Héliciculture</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>Formation en anglais</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>Développement web</td>
+                </tr>
+            </table>
         </section>
         <section id="contact">
-            <h1>Contact</h1>
-            <p>N'hésitez pas à me contacter pour toute question ou collaboration.</p>
+            <h1>Me contacter</h1>
+            <p>Pour toute question ou information complémentaire, n'hésitez pas à me contacter.</p>
+            <form>
+                <label for="name">Nom :</label>
+                <input type="text" id="name" name="name" required><br><br>
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" required><br><br>
+                <label for="message">Message :</label><br>
+                <textarea id="message" name="message" rows="5" cols="40" required></textarea><br><br>
+                <input type="submit" value="Envoyer">
+            </form> 
+
         </section>
     </main>
     <footer>
-        <p>&copy; 2024 Nasser. Tous droits réservés.</p>
+        <p>&copy; 2026 ADEBO Nasser. Tous droits réservés.</p>
     </footer>
 </body>
 </html>
